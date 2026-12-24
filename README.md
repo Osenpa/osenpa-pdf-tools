@@ -4,7 +4,7 @@
 
 Osenpa PDF Tools is a free Windows app for everyday PDF jobs. You can merge PDFs, put pages in order, make a file smaller for email and turn a scan into a PDF you can search. Your documents are processed on your PC and are not uploaded.
 
-[Get Osenpa PDF Tools from Microsoft Store](https://apps.microsoft.com/detail/9NTM49W58PSX?cid=github-pdftools) | [Product page](https://osenpa.com/osenpa-pdf-tools) | [Merge PDFs without uploading them](https://osenpa.com/guides/merge-pdf-offline-windows)
+[Get Osenpa PDF Tools from the Microsoft Store](https://apps.microsoft.com/detail/9NTM49W58PSX?cid=github-pdftools) | [Product page](https://osenpa.com/osenpa-pdf-tools) | [Merge PDFs without uploading them](https://osenpa.com/guides/merge-pdf-offline-windows)
 
 ![Three PDFs in the Merge tool with a preview of the ten result pages](images/merge.png)
 
@@ -60,7 +60,7 @@ A clean scan gives good results, but recognition makes mistakes. Compare names a
 
 ### When does the app go online?
 
-It checks for updates, checks a Pro license through Microsoft Store, loads the list of supporters when you open Support, and downloads a recognition language or the page correction model from GitHub when you need one. Your PDFs are not part of any of this. See [network and data](https://osenpa.com/network-and-data).
+It checks for updates, checks a Pro license through the Microsoft Store, loads the list of supporters when you open Support, and downloads a recognition language or the page correction model from GitHub when you need one. Your PDFs are not part of any of this. See [network and data](https://osenpa.com/network-and-data).
 
 ## Requirements
 
@@ -76,6 +76,6 @@ Email support@osenpa.com or [open an issue](https://github.com/Osenpa/osenpa-pdf
 
 [Release notes](https://osenpa.com/releases) | [All guides](https://osenpa.com/guides)
 
-Osenpa PDF Tools is closed-source. You will find its description and issue tracker here, and the app in Microsoft Store.
+Osenpa PDF Tools is closed-source. You will find its description and issue tracker here, and the app in the Microsoft Store.
 
 Publisher: [Osenpa](https://osenpa.com). All rights reserved.
