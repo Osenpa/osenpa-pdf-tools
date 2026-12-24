@@ -8,21 +8,25 @@ Osenpa PDF Tools is a free Windows app for everyday PDF jobs. You can merge PDFs
 
 ![Three PDFs in the Merge tool with a preview of the ten result pages](images/merge.png)
 
-Free, closed-source software. You will find screenshots and answers here, and the app in Microsoft Store.
-
 ## What it does
 
 ### Combine and arrange pages
 
 Merge several PDFs, split one by page ranges or by file size, and reorder, rotate, crop or delete pages from their previews. It can also remove blank pages and add page numbers.
 
+![Page previews in Organize pages, with page 2 selected](images/organize-pages.png)
+
 ### Make a PDF smaller
 
 Compress has three levels: Keep quality, Balanced and Smallest size. In a test with a 51-page set of reports, Balanced brought the file from 3.58 MB down to 2.4 MB. How much you gain depends on what the PDF contains.
 
+![A PDF compressed from 22.76 MB to 6.14 MB with Smallest size](images/compress.png)
+
 ### Search a scanned document
 
 The app recognizes the text in a scanned PDF and saves it as a searchable PDF or a text file. English works offline as soon as the app is installed. Other languages may need a download first. You can also straighten a photo of a page and clean up its background.
+
+![Recognized text from a scanned report](images/searchable-scans.png)
 
 ### Convert images
 
@@ -31,15 +35,6 @@ Turn JPG and PNG images into a PDF, or save PDF pages as JPG or PNG.
 ### Prepare the file for sending
 
 Place a signature image or a watermark, set a password, remove a password you know, or delete hidden details such as the author name.
-
-<p>
-<img src="images/compress.png" width="49%" alt="A PDF compressed from 22.76 MB to 6.14 MB with Smallest size">
-<img src="images/organize-pages.png" width="49%" alt="Page previews in Organize pages">
-</p>
-<p>
-<img src="images/searchable-scans.png" width="49%" alt="Recognized text from a scanned report">
-<img src="images/images-to-pdf.png" width="49%" alt="Two JPG images ready to become one PDF">
-</p>
 
 ## What costs money
 
@@ -71,10 +66,16 @@ It checks for updates, checks a Pro license through Microsoft Store, loads the l
 
 Windows 10 version 2004 or later, or Windows 11, on an x64 PC. The interface is available in 16 languages.
 
+## Reviews
+
+[Techno360](https://techno360.in/osenpa-pdf-tools-review/) and [Softpedia](https://www.softpedia.com/get/Office-tools/PDF/Osenpa-PDF-Tools.shtml) reviewed Osenpa PDF Tools, and [JustGeek](https://www.justgeek.fr/osenpa-pdf-tools-152374/) wrote about it in French.
+
 ## Help and bug reports
 
 Email support@osenpa.com or [open an issue](https://github.com/Osenpa/osenpa-pdf-tools/issues). Say which tool you used and what the message said. Please do not attach a confidential PDF, because issues are public.
 
 [Release notes](https://osenpa.com/releases) | [All guides](https://osenpa.com/guides)
+
+Osenpa PDF Tools is closed-source. You will find its description and issue tracker here, and the app in Microsoft Store.
 
 Publisher: [Osenpa](https://osenpa.com). All rights reserved.
