@@ -60,7 +60,7 @@ A clean scan gives good results, but recognition makes mistakes. Compare names a
 
 ### When does the app go online?
 
-It checks for updates, checks a Pro license through Microsoft Store, loads the list of supporters when you open Support, and downloads a recognition language if you choose one. Your PDFs are not part of any of this. See [network and data](https://osenpa.com/network-and-data).
+It checks for updates, checks a Pro license through Microsoft Store, loads the list of supporters when you open Support, and downloads a recognition language or the page correction model from GitHub when you need one. Your PDFs are not part of any of this. See [network and data](https://osenpa.com/network-and-data).
 
 ## Requirements
 
