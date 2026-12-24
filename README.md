@@ -1,0 +1,80 @@
+<img src="images/icon.png" width="96" height="96" alt="Osenpa PDF Tools icon">
+
+# Osenpa PDF Tools
+
+Osenpa PDF Tools is a free Windows app for everyday PDF jobs. You can merge PDFs, put pages in order, make a file smaller for email and turn a scan into a PDF you can search. Your documents are processed on your PC and are not uploaded.
+
+[Get Osenpa PDF Tools from Microsoft Store](https://apps.microsoft.com/detail/9NTM49W58PSX?cid=github-pdftools) | [Product page](https://osenpa.com/osenpa-pdf-tools) | [Merge PDFs without uploading them](https://osenpa.com/guides/merge-pdf-offline-windows)
+
+![Three PDFs in the Merge tool with a preview of the ten result pages](images/merge.png)
+
+Free, closed-source software. You will find screenshots and answers here, and the app in Microsoft Store.
+
+## What it does
+
+### Combine and arrange pages
+
+Merge several PDFs, split one by page ranges or by file size, and reorder, rotate, crop or delete pages from their previews. It can also remove blank pages and add page numbers.
+
+### Make a PDF smaller
+
+Compress has three levels: Keep quality, Balanced and Smallest size. In a test with a 51-page set of reports, Balanced brought the file from 3.58 MB down to 2.4 MB. How much you gain depends on what the PDF contains.
+
+### Search a scanned document
+
+The app recognizes the text in a scanned PDF and saves it as a searchable PDF or a text file. English works offline as soon as the app is installed. Other languages may need a download first. You can also straighten a photo of a page and clean up its background.
+
+### Convert images
+
+Turn JPG and PNG images into a PDF, or save PDF pages as JPG or PNG.
+
+### Prepare the file for sending
+
+Place a signature image or a watermark, set a password, remove a password you know, or delete hidden details such as the author name.
+
+<p>
+<img src="images/compress.png" width="49%" alt="A PDF compressed from 22.76 MB to 6.14 MB with Smallest size">
+<img src="images/organize-pages.png" width="49%" alt="Page previews in Organize pages">
+</p>
+<p>
+<img src="images/searchable-scans.png" width="49%" alt="Recognized text from a scanned report">
+<img src="images/images-to-pdf.png" width="49%" alt="Two JPG images ready to become one PDF">
+</p>
+
+## What costs money
+
+Everything above is free. Pro is an optional one-time purchase for people who work with many files. It processes whole folders, runs saved presets and custom recipes, and watches up to five folders for new PDFs. Bates numbering, redaction and comparing two PDFs are part of Pro too. Each Pro feature is free until its first successful run.
+
+## Questions
+
+### Can I edit the text of a PDF?
+
+No. Osenpa PDF Tools works with pages and files. To change a paragraph you need a PDF text editor, or the original document.
+
+### Is the signature a digital signature?
+
+It is a picture or text placed on the page. A signature with a certificate needs a different program.
+
+### Can it open a PDF if I forgot the password?
+
+No. You need the current password to save an unlocked copy.
+
+### How good is the text recognition?
+
+A clean scan gives good results, but recognition makes mistakes. Compare names and numbers with the original before you rely on them.
+
+### When does the app go online?
+
+It checks for updates, checks a Pro license through Microsoft Store, loads the list of supporters when you open Support, and downloads a recognition language if you choose one. Your PDFs are not part of any of this. See [network and data](https://osenpa.com/network-and-data).
+
+## Requirements
+
+Windows 10 version 2004 or later, or Windows 11, on an x64 PC. The interface is available in 16 languages.
+
+## Help and bug reports
+
+Email support@osenpa.com or [open an issue](https://github.com/Osenpa/osenpa-pdf-tools/issues). Say which tool you used and what the message said. Please do not attach a confidential PDF, because issues are public.
+
+[Release notes](https://osenpa.com/releases) | [All guides](https://osenpa.com/guides)
+
+Publisher: [Osenpa](https://osenpa.com). All rights reserved.
