@@ -78,4 +78,6 @@ Email support@osenpa.com or [open an issue](https://github.com/Osenpa/osenpa-pdf
 
 Osenpa PDF Tools is closed-source. You will find its description and issue tracker here, and the app in the Microsoft Store.
 
+Also by Osenpa: [Just Converter](https://github.com/Osenpa/just-converter) turns a PDF into a Word document, and [CiteFlow](https://github.com/Osenpa/citeflow) keeps research PDFs with their notes. [All 11 apps](https://github.com/Osenpa)
+
 Publisher: [Osenpa](https://osenpa.com). All rights reserved.
