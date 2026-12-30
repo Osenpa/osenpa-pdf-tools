@@ -12,19 +12,17 @@ Osenpa PDF Tools is a free Windows app for everyday PDF jobs. You can merge PDFs
 
 ### Combine and arrange pages
 
-Merge several PDFs, split one by page ranges or by file size, and reorder, rotate, crop or delete pages from their previews. It can also remove blank pages and add page numbers.
+Merge several PDFs and keep their bookmarks and links. Split one by page ranges, main bookmarks or file size, and reorder, rotate, crop or delete pages from their previews. You can also remove blank pages and add page numbers.
 
 ![Page previews in Organize pages, with page 2 selected](images/organize-pages.png)
 
 ### Make a PDF smaller
 
-Compress has three levels: Keep quality, Balanced and Smallest size. In a test with a 51-page set of reports, Balanced brought the file from 3.58 MB down to 2.4 MB. How much you gain depends on what the PDF contains.
-
-![A PDF compressed from 22.76 MB to 6.14 MB with Smallest size](images/compress.png)
+Compress has three levels: Keep quality, Balanced and Smallest size. After each run you see the size before and after. How much you gain depends on what the PDF contains: scans and photos shrink a lot, plain text only a little.
 
 ### Search a scanned document
 
-The app recognizes the text in a scanned PDF and saves it as a searchable PDF or a text file. English works offline as soon as the app is installed. Other languages may need a download first. You can also straighten a photo of a page and clean up its background.
+The app recognizes the text in a scanned PDF and saves it as a searchable PDF or a text file. If a scan already has poor hidden text from another program, it is replaced. The result names pages that could not be read or that need a check. English works offline as soon as the app is installed. Other languages may need a download first. You can also straighten a photo of a page and clean up its background.
 
 ![Recognized text from a scanned report](images/searchable-scans.png)
 
